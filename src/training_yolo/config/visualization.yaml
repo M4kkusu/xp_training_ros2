@@ -1,0 +1,12 @@
+/**:
+  ros__parameters:
+    image_topic: /training/camera/image
+    detections_topic: /training/yolo/detections
+    summary_topic: /training/yolo/summary
+    out_topic: /training/yolo/visualization
+    http_enabled: true
+    http_host: 127.0.0.1
+    http_port: 8080
+    jpeg_quality: 85
+    window_sec: 1.0
+    show_legend: true

@@ -2,3 +2,5 @@
 **/install/
 **/log/
 **/__pycache__/
+src/training_yolo/data/
+.tmp_ssh/

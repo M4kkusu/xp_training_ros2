@@ -1,0 +1,11 @@
+/**:
+  ros__parameters:
+    image_topic: /training/camera/image
+    weights: ""                 # 留空自动使用 share/training_yolo/weights/best.pt
+    backend: auto               # auto | ultralytics | onnx
+    device: auto                # auto (优先 cuda:0) | cuda:0 | cpu
+    conf: 0.35
+    iou: 0.45
+    imgsz: 640
+    publish_debug: true         # 发布画有检测框的 /training/yolo/debug_image
+    log_detections: true
