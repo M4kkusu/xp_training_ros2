@@ -28,18 +28,18 @@ diff_drive_controller:
     base_frame_id: base_footprint
     odom_frame_id: odom
     enable_odom_tf: true
-    publish_rate: 50
+    publish_rate: 50.0
 
     cmd_vel_timeout: 0.5    # 自动停止
 
     position_feedback: true
     open_loop: false
 
-    linear.x.max_velocity: 1
-    linear.x.min_velocity: -1
+    linear.x.max_velocity: 1.0
+    linear.x.min_velocity: -1.0
 
-    angular.z.max_velocity: 1
-    angular.z.min_velocity: -1
+    angular.z.max_velocity: 1.0
+    angular.z.min_velocity: -1.0
 
 arm_controller:
   ros__parameters:
@@ -54,4 +54,4 @@ arm_controller:
       - position
     state_interfaces:
       - position
-    action_monitor_rate: 20
+    action_monitor_rate: 20.0
